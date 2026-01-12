@@ -1,0 +1,4 @@
+# Task Pro Security
+RewriteEngine On
+php_flag display_errors On
+Options -Indexes

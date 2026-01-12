@@ -1,0 +1,26 @@
+[2026-01-06 15:28:19] === DÉBUT CRON NOTIFICATIONS ===
+[2026-01-06 15:28:19] Connexion DB réussie
+[2026-01-06 15:28:19] Configuration email chargée
+[2026-01-06 15:28:19] PHPMailer chargé
+[2026-01-06 15:28:19] Tâches arrivant à échéance : 0
+[2026-01-06 15:28:19] Tâches en retard : 9
+[2026-01-06 15:28:19] Notification BDD créée pour tâche en retard #1
+[2026-01-06 15:28:20] ERREUR envoi email tâche en retard #1 : SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: H�te inconnu. 
+[2026-01-06 15:28:20] Notification BDD créée pour tâche en retard #6
+[2026-01-06 15:28:20] ERREUR envoi email tâche en retard #6 : SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: H�te inconnu. 
+[2026-01-06 15:28:20] Notification BDD créée pour tâche en retard #13
+[2026-01-06 15:28:20] ERREUR envoi email tâche en retard #13 : SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: H�te inconnu. 
+[2026-01-06 15:28:20] Notification BDD créée pour tâche en retard #15
+[2026-01-06 15:28:20] ERREUR envoi email tâche en retard #15 : SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: H�te inconnu. 
+[2026-01-06 15:28:20] Notification BDD créée pour tâche en retard #18
+[2026-01-06 15:28:20] ERREUR envoi email tâche en retard #18 : SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: H�te inconnu. 
+[2026-01-06 15:28:20] Notification BDD créée pour tâche en retard #19
+[2026-01-06 15:28:20] ERREUR envoi email tâche en retard #19 : SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: H�te inconnu. 
+[2026-01-06 15:28:20] Notification BDD créée pour tâche en retard #27
+[2026-01-06 15:28:20] ERREUR envoi email tâche en retard #27 : SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: H�te inconnu. 
+[2026-01-06 15:28:20] Notification BDD créée pour tâche en retard #30
+[2026-01-06 15:28:20] ERREUR envoi email tâche en retard #30 : SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: H�te inconnu. 
+[2026-01-06 15:28:20] Notification BDD créée pour tâche en retard #31
+[2026-01-06 15:28:20] ERREUR envoi email tâche en retard #31 : SMTP Error: Could not connect to SMTP host. Failed to connect to server SMTP server error: Failed to connect to server Additional SMTP info: php_network_getaddresses: getaddrinfo for smtp.gmail.com failed: H�te inconnu. 
+[2026-01-06 15:28:20] === FIN CRON NOTIFICATIONS ===
+[2026-01-06 15:28:20] 
